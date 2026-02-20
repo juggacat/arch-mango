@@ -1,0 +1,104 @@
+// -*- mode: jsonc -*-
+{
+    "reload_style_on_change": true,
+    "height": 28, 
+    "spacing": 7,
+    "modules-left": [
+        "ext/workspaces"
+    ],
+    "modules-center": [  
+    ],
+    "modules-right": [
+        "tray",
+        "mpris",
+        "custom/weather",
+        "custom/sep",
+        "pulseaudio",
+        "network",
+        "bluetooth",
+        "battery",
+        "custom/sep",
+        "clock"
+    ],
+    "bluetooth": {
+        "format": "󰂯",
+        "format-disabled": "󰂲",
+        "format-connected": "󰂱",
+        "tooltip-format": "{controller_alias}\t{controller_address}",
+        "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+        "on-click": "blueman-manager"
+    },
+    "custom/sep": {
+        "format": ""
+    },
+    "ext/workspaces": {
+        "persistent-workspaces": {
+            "1": [],
+            "2": [], 
+            "3": []
+        }
+    },
+    "mpris": {
+        "format": "{status_icon} <span color='#D9D1C1'>{dynamic}</span>",
+        "format-paused": "{status_icon} {dynamic}",
+        "status-icons": {
+            "playing": "<span color='#A4B099'>▶</span>",
+            "paused": "<span color='#B89C6A'>⏸</span>",
+            "stopped": "<span color='#5C5E51'></span>"
+        },
+        "dynamic-len": 25
+    },
+    "custom/weather": {
+        "format": "{}",
+        "interval": 600,
+        "return-type": "json",
+        "exec": "~/.config/waybar/scripts/weather.sh"
+    },
+    "tray": {
+        "spacing": 10
+    },
+    "clock": {
+	    "format": "{:%A, %B %d @ <span color='#B89C6A'>%I:%M %p</span>}"
+    },
+    "cpu": {
+        "format": "<span color='#7D8471'></span> <span color='#D9D1C1'>{usage}%</span>",
+        "tooltip": false
+    },
+    "memory": {
+        "format": "<span color='#B89C6A'></span> <span color='#D9D1C1'>{used:0.1f}G</span>",
+        "tooltip": false
+    },
+    "battery": {
+        "states": {
+            "good": 95,
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{icon}",
+        "format-full": "{icon}",
+        "format-charging": "󰚥",
+        "format-alt": "{time} {capacity}% {icon}",
+        "format-icons": ["", "", "", "", ""]
+    },
+    "battery#bat2": {
+        "bat": "BAT2"
+    },
+    "network": {
+        "format-wifi": "",
+        "format-ethernet": "{ipaddr}/{cidr} ",
+        "tooltip-format": "{ifname} via {gwaddr} ",
+        "format-linked": "{ifname} (No IP) ",
+        "format-disconnected": "Disconnected ⚠",
+        "format-alt": "{ifname}: {ipaddr}/{cidr}"
+    },
+    "pulseaudio": {
+        "scroll-step": 5,
+        "format": "{icon}",
+        "format-muted": "",
+        "format-icons": {
+            "default": ["", "", ""]
+        },
+        "on-click": "pavucontrol"
+    }
+}

@@ -1,0 +1,60 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font Propo";
+    font-size: 14px;
+    background: #1A1C14;
+}
+
+window#waybar {
+    background: #1A1C14; /* Makes the bar float */
+}
+
+/* Individual capsule style */
+#workspaces,
+#clock,
+#pulseaudio,
+#memory,
+#cpu,
+#network,
+#bluetooth,
+#battery,
+#custom-weather,
+#tray {
+    background-color: #1A1C14; /* Nord Dark Grey */
+    color: #BEB7A4;
+    border-radius: 0px;
+    margin: 0px 3px;
+}
+
+#workspaces button {
+    padding: 0 6px;
+    color: #D9D1C1;
+}
+
+#workspaces button.active {
+    color: #D97941;
+    font-weight: bold;
+}
+
+#workspaces button.empty {
+    color: #3D3F33;
+}
+
+#mpris,
+#custom-power {
+    color: #F2E9E1;
+}
+
+#clock {
+    padding-right: 6px;
+    color: #F2E9E1;
+}
+
+#custom-sep {
+    padding: 0px 5px;
+}
+
+#battery.critical {
+    background-color: #bf616a; /* Red for low battery */
+}

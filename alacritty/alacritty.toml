@@ -1,0 +1,38 @@
+# Tiger & Mist - Based on Stephen Njoto's Artwork
+
+# Default colors
+[colors.primary]
+background = '#1A1C14'
+foreground = '#D9D1C1'
+
+# Cursor colors
+[colors.cursor]
+cursor = '#D97941'
+text = '#1A1C14'
+
+# Normal colors
+[colors.normal]
+black   = '#1A1C14'
+red     = '#8C3B2B' # Fallen red leaf
+green   = '#7D8471' # Sage water reflection
+yellow  = '#B89C6A' # Golden tiger tan
+blue    = '#5C5E51' # Deep murky mid-tone
+magenta = '#BEB7A4' # Dusty tiger fur
+cyan    = '#A4B099' # Misty highlights
+white   = '#D9D1C1' # Parchment white
+
+# Bright colors
+[colors.bright]
+black   = '#3D3F33' # Mossy stone
+red     = '#D97941' # Tiger Orange (Bright)
+green   = '#A4B099' # Light mist green
+yellow  = '#E6C68A' # Bright tiger highlight
+blue    = '#7D8471' # Clearer water tone
+magenta = '#F2E9E1' # Pure highlight white
+cyan    = '#C9D4BE' # Bright mist
+white   = '#F2E9E1' # Crisp highlight
+
+# Selection colors
+[colors.selection]
+background = '#3D3F33'
+text = '#F2E9E1'
